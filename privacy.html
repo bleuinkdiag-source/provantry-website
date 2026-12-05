@@ -69,70 +69,101 @@
 </head>
 <body>
   <div class="wrap">
-    <a class="back" href="index.html">&larr; Provantry</a>
+    <a class="back" href="provantry.html">&larr; Provantry</a>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: September 2026</p>
+    <p class="updated">Last updated: December 4, 2026</p>
 
-    <p>Provantry ("we," "our," or "us") is developed by Blue Ink Diagnostics. This Privacy Policy explains what information Provantry collects, how it's used, and your choices regarding that information.</p>
+    <p>Provantry ("we," "our," or "us") is developed by Blue Ink Diagnostics LLC. This Privacy Policy explains what information Provantry collects, how it's used, who it's shared with, and the choices you have.</p>
     <p>By using Provantry, you agree to the collection and use of information as described in this policy.</p>
 
     <h2>1. Information We Collect</h2>
 
     <h3>Account Information</h3>
-    <p>When you create an account, we collect your email address and a securely hashed password. We do not have access to your plain-text password at any time.</p>
+    <p>When you create an account, we collect your email address and a securely hashed password. We do not have access to your plain-text password at any time. We also keep your plan level (for example, Free or Pro) so the app knows which features to show you.</p>
 
-    <h3>Inventory Data</h3>
+    <h3>Inventory and Planning Data</h3>
     <p>Provantry stores the information you enter to use the app's core features, including:</p>
     <ul>
-      <li>Names, brands, and categories of food items you scan or enter</li>
-      <li>Quantities, storage locations, and expiration dates you provide</li>
-      <li>Menus, meal plans, and recipe templates you create</li>
-      <li>Timestamps of when items were added or updated</li>
+      <li>Names, brands, and categories of food items you scan or enter by hand</li>
+      <li>Quantities, storage locations (and their type, such as fridge, freezer, or pantry), and expiration dates you provide, including month-only dates</li>
+      <li>Ingredient types and minimum ("par") levels you set</li>
+      <li>Your grocery list, menus, meal plans, and meal templates</li>
+      <li>Timestamps of when items were added or updated, and a history of changes to your stock</li>
     </ul>
     <p>This data is stored to provide the app's functionality to you and is associated with your account.</p>
+
+    <h3>Settings</h3>
+    <p>We store the settings you choose, such as whether to show the expiration alert after you log in, how many days of warning you want for each kind of storage location, and whether meal plans reduce your inventory automatically.</p>
+
+    <h3>Households</h3>
+    <p>If you use the Household feature, we store the email addresses you invite, single-use join codes, who has joined your household, and the permissions you give each member. Members of a household share the household owner's inventory and use the owner's plan. The owner can see the email address of each member, and a person invited by email can see the email address of the owner who invited them.</p>
+
+    <h3>Feedback and Support Messages</h3>
+    <p>If you send feedback or report a problem from inside the app, we collect your message, the email address on your account, your app version, and your device platform (for example, Android). The message is saved and emailed to us so we can respond. If you email us directly, we receive the information you include in that email.</p>
 
     <h3>Camera Access</h3>
     <p>Provantry uses your device's camera to scan product barcodes. Barcode images are processed on your device to read the barcode number and are not stored, saved, or transmitted anywhere. Only the resulting barcode number is used to look up product information.</p>
 
+    <h3>Product Pictures</h3>
+    <p>When a scanned product has a picture in the Open Food Facts database, we save the link to that picture and show it on your inventory cards. The picture is loaded from Open Food Facts' servers, so, as with any image on the internet, their servers can see that your device requested it. We do not collect or store pictures taken or chosen from your device.</p>
+
     <h3>Information We Do Not Collect</h3>
-    <p>We do not collect your precise location, contacts, photos (beyond the barcode-scanning use above), or browsing history. We do not use advertising trackers, and we do not sell your data to third parties.</p>
+    <p>We do not collect your precise location, contacts, photos from your device, or browsing history. We do not use advertising trackers, and we do not sell your data to third parties. Expiration alerts are shown inside the app when you open it; Provantry does not currently send push notifications.</p>
 
     <h2>2. How We Use Your Information</h2>
     <p>We use the information described above to:</p>
     <ul>
-      <li>Provide and maintain the app's inventory tracking, menu planning, and related features</li>
+      <li>Provide and maintain the app's inventory tracking, menu planning, household sharing, and related features</li>
+      <li>Show you alerts about food that is expired or about to expire</li>
       <li>Authenticate your account and keep your data secure</li>
-      <li>Send you account-related emails, such as password reset codes</li>
+      <li>Send you account-related emails, such as email confirmation and password reset codes</li>
       <li>Respond to feedback or support requests you send us</li>
+      <li>Keep the app working and improve it, using the app version and platform you send us with feedback</li>
     </ul>
 
     <h2>3. Third-Party Services</h2>
     <p>Provantry relies on the following third-party services to operate:</p>
     <ul>
-      <li><strong>Supabase</strong> — provides our database, authentication, and backend infrastructure. Your account and inventory data is stored on Supabase's servers.</li>
-      <li><strong>Open Food Facts</strong> — a public, open product database we query using scanned barcode numbers to retrieve product names and details. No personal or account information is sent to this service — only the barcode number itself.</li>
-      <li><strong>Resend</strong> — used to deliver transactional emails, such as password reset codes, to the email address you provide.</li>
+      <li><strong>Supabase</strong> &mdash; provides our database, authentication, and backend infrastructure, including the server functions that handle feedback and account deletion. Your account and inventory data is stored on Supabase's servers.</li>
+      <li><strong>Open Food Facts</strong> &mdash; a public, open product database we query using scanned barcode numbers to retrieve product names, details, and pictures. No personal or account information is sent to this service &mdash; only the barcode number itself, plus the ordinary technical information any request to a website includes, such as your IP address when your device loads a product picture.</li>
+      <li><strong>Resend</strong> &mdash; used to deliver emails, such as confirmation and password reset emails to the address you provide, and your feedback messages to us.</li>
+      <li><strong>Google Play</strong> &mdash; distributes the Android app. Google collects the information it normally collects when you download or update an app, under its own privacy policy.</li>
     </ul>
-    <p>Each of these providers has its own privacy practices governing the data they process on our behalf.</p>
+    <p>Each of these providers has its own privacy practices governing the data they process on our behalf. If paid plans are offered in the future, payments will be handled by a payment provider such as Google Play or Stripe; we do not receive or store your card number.</p>
 
-    <h2>4. Data Security</h2>
-    <p>We take reasonable measures to protect your information, including encrypted data transmission and access controls that ensure your inventory data is only accessible to your own account. However, no method of electronic storage or transmission is 100% secure, and we cannot guarantee absolute security.</p>
+    <h2>4. Sharing Your Information</h2>
+    <p>We do not sell your personal information. We share it only:</p>
+    <ul>
+      <li>With the service providers listed above, to operate the app</li>
+      <li>With the members of a household you create or join, as described in the Households section</li>
+      <li>When required by law, or to protect the rights, safety, or security of our users or the app</li>
+    </ul>
 
-    <h2>5. Data Retention and Deletion</h2>
-    <p>We retain your account and inventory data for as long as your account remains active. If you would like your account and associated data deleted, contact us at the email below, and we will process your request within a reasonable timeframe.</p>
+    <h2>5. Data Security</h2>
+    <p>We take reasonable measures to protect your information, including encrypted data transmission and access controls that ensure your inventory data is only accessible to your own account and to the household you belong to. However, no method of electronic storage or transmission is 100% secure, and we cannot guarantee absolute security.</p>
 
-    <h2>6. Children's Privacy</h2>
-    <p>Provantry is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us so we can delete it.</p>
+    <h2>6. Your Choices, Data Retention and Deletion</h2>
+    <p>We keep your account and inventory data for as long as your account is active. You are in control of it:</p>
+    <ul>
+      <li><strong>Delete your account in the app.</strong> Open Account, tap Delete account, type DELETE to confirm, and tap the red button. This permanently deletes your login and email address, your inventory, storage locations and scan history, your menus, meal templates and grocery list, your feedback messages, your settings, and your household membership. If you own a household that still has members, remove them first from the Household screen.</li>
+      <li><strong>Clear your inventory.</strong> Account also lets you clear your inventory without deleting your account.</li>
+      <li><strong>Can't get into the app?</strong> Email us at the address below from the email address on your account, with the subject "Delete my Provantry account." We will confirm it is you and delete the account within 30 days. Instructions are also at <a href="delete-account.html">our account deletion page</a>.</li>
+      <li><strong>Turn off alerts.</strong> You can switch off the expiration alert, or change its timing, in Account.</li>
+    </ul>
+    <p>Shared product information (such as a product name or brand from a barcode lookup) is not tied to you and may remain after your account is deleted. Records kept by a payment provider, if you ever buy a paid plan, are governed by that provider's policies.</p>
 
-    <h2>7. Changes to This Policy</h2>
+    <h2>7. Children's Privacy</h2>
+    <p>Provantry is not directed at children under 13, and we do not knowingly collect personal information from children under 13. Provantry does not ask you to enter any information about children. If you believe a child has provided us with personal information, please contact us so we can delete it.</p>
+
+    <h2>8. Changes to This Policy</h2>
     <p>We may update this Privacy Policy from time to time. Changes will be reflected by an updated "Last updated" date at the top of this page. We encourage you to review this policy periodically.</p>
 
-    <h2>8. Contact Us</h2>
-    <p>If you have questions about this Privacy Policy or your data, contact us at:</p>
-    <p><strong>Email:</strong> <a href="mailto:bleuinkdiag@gmail.com">bleuinkdiag@gmail.com</a></p>
+    <h2>9. Contact Us</h2>
+    <p>If you have questions about this Privacy Policy or your data, or want to ask us to delete or correct your information, contact us at:</p>
+    <p><strong>Email:</strong> <a href="mailto:Bleuinkdiag@gmail.com">Bleuinkdiag@gmail.com</a></p>
 
     <footer>
-      Provantry is developed by Blue Ink Diagnostics.
+      Provantry is developed by Blue Ink Diagnostics LLC.
     </footer>
   </div>
 </body>
